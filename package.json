@@ -1,0 +1,25 @@
+{
+  "name": "cap-ts-template",
+  "version": "1.0.0",
+  "description": "A simple CAP TypeScript template.",
+  "dependencies": {
+    "@sap/cds": "^9",
+    "express": "^4"
+  },
+  "devDependencies": {
+    "@cap-js/cds-typer": ">=0.38",
+    "@cap-js/cds-types": "^0.15.0",
+    "@cap-js/sqlite": "^2",
+    "@types/node": "^25.0.10",
+    "cds-swagger-ui-express": "^0.10.0",
+    "tsx": "^4",
+    "typescript": "^5"
+  },
+  "scripts": {
+    "start": "cds-serve"
+  },
+  "private": true,
+  "imports": {
+    "#cds-models/*": "./@cds-models/*/index.js"
+  }
+}
