@@ -1,0 +1,1 @@
+export const simpleFormat = (id: string, level: number, ...args: any[]) => [ `[\x1b[38;5;208m${id}\x1b[0m]`, '-', ...args ];
