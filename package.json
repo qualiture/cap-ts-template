@@ -16,14 +16,19 @@
         "cds-swagger-ui-express": "^0.10.0",
         "ts-jest": "^29.4.6",
         "tsx": "^4",
-        "typescript": "^5"
+        "typescript": "^5",
+        "cds-plugin-ui5": "^0.13.0"
     },
     "scripts": {
         "start": "cds-serve",
-        "test": "jest --coverage"
+        "test": "jest --coverage",
+        "watch-ui5": "cds watch --open my.namespace.captstemplate.ui5/index.html?sap-ui-xx-viewCache=false --livereload false"
     },
     "private": true,
     "imports": {
         "#cds-models/*": "./@cds-models/*/index.js"
-    }
+    },
+    "workspaces": [
+        "app/*"
+    ]
 }

@@ -19,5 +19,5 @@
         "rootDir": "./"
     },
     "include": ["./srv/**/*", "./app/**/*"],
-    "exclude": ["node_modules", "dist", "test"]
+    "exclude": ["node_modules", "dist", "test", "**/*.*js"]
 }
