@@ -1,7 +1,7 @@
 import Opa5 from 'sap/ui/test/Opa5';
 import Press from 'sap/ui/test/actions/Press';
 
-const viewName = 'my.namespace.captstemplate.ui5.view.Main';
+const viewName = 'my.namespace.cap_ts_template.ui5.view.Main';
 
 export default class MainPage extends Opa5 {
     // Actions

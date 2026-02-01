@@ -1,7 +1,8 @@
-<mvc:View controllerName="my.namespace.captstemplate.ui5.controller.App"
+<mvc:View
+    controllerName="my.namespace.cap_ts_template.ui5.controller.App"
     displayBlock="true"
     xmlns:mvc="sap.ui.core.mvc"
-    xmlns="sap.m">
-    <App id="app">
-    </App>
+    xmlns="sap.m"
+>
+    <App id="app" />
 </mvc:View>

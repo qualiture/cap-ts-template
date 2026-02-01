@@ -1,4 +1,4 @@
-import Main from 'my/namespace/captstemplate/ui5/controller/Main.controller';
+import Main from 'my/namespace/cap_ts_template/ui5/controller/Main.controller';
 
 QUnit.module('Sample Main controller test');
 

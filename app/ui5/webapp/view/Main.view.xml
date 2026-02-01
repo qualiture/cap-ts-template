@@ -1,10 +1,10 @@
 <mvc:View
-    controllerName="my.namespace.captstemplate.ui5.controller.Main"
+    controllerName="my.namespace.cap_ts_template.ui5.controller.Main"
     xmlns:mvc="sap.ui.core.mvc"
     xmlns="sap.m"
     xmlns:core="sap.ui.core"
     core:require="{
-		formatter: 'my/namespace/captstemplate/ui5/model/formatter'
+		formatter: 'my/namespace/cap_ts_template/ui5/model/formatter'
 	}"
 >
     <Page

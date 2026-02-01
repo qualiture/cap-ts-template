@@ -12,17 +12,12 @@
         "outDir": "./dist",
         "baseUrl": "./",
         "paths": {
-            "my/namespace/captstemplate/ui5/*": ["./webapp/*"],
-			"unit/*": ["./webapp/test/unit/*"],
-			"integration/*": ["./webapp/test/integration/*"]
+            "my/namespace/cap_ts_template/ui5/*": ["./webapp/*"],
+            "unit/*": ["./webapp/test/unit/*"],
+            "integration/*": ["./webapp/test/integration/*"]
         },
-        "typeRoots": [
-            "./node_modules/@types",
-            "./node_modules/@sapui5/types",
-            "../../node_modules/@types",
-            "../../node_modules/@sapui5/types"
-        ]
+        "typeRoots": ["./node_modules/@types", "./node_modules/@sapui5/types", "../../node_modules/@types", "../../node_modules/@sapui5/types"]
     },
-	"exclude": ["./webapp/test/e2e/**/*"],
+    "exclude": ["./webapp/test/e2e/**/*"],
     "include": ["./webapp/**/*"]
 }

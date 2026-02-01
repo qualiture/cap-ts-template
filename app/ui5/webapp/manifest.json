@@ -2,7 +2,7 @@
     "_version": "2.0.0",
 
     "sap.app": {
-        "id": "my.namespace.captstemplate.ui5",
+        "id": "my.namespace.cap_ts_template.ui5",
         "type": "application",
         "i18n": "i18n/i18n.properties",
         "title": "{{appTitle}}",
@@ -55,7 +55,7 @@
             "i18n": {
                 "type": "sap.ui.model.resource.ResourceModel",
                 "settings": {
-                    "bundleName": "my.namespace.captstemplate.ui5.i18n.i18n"
+                    "bundleName": "my.namespace.cap_ts_template.ui5.i18n.i18n"
                 }
             },
             "": {
@@ -81,7 +81,7 @@
                 "routerClass": "sap.m.routing.Router",
                 "type": "View",
                 "viewType": "XML",
-                "path": "my.namespace.captstemplate.ui5.view",
+                "path": "my.namespace.cap_ts_template.ui5.view",
                 "controlAggregation": "pages",
                 "controlId": "app",
                 "transition": "slide"
@@ -101,7 +101,7 @@
             }
         },
         "rootView": {
-            "viewName": "my.namespace.captstemplate.ui5.view.App",
+            "viewName": "my.namespace.cap_ts_template.ui5.view.App",
             "type": "XML",
             "id": "App"
         }

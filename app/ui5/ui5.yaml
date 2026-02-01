@@ -1,8 +1,8 @@
 # yaml-language-server: $schema=https://sap.github.io/ui5-tooling/schema/ui5.yaml.json
 
-specVersion: "4.0"
+specVersion: '4.0'
 metadata:
-  name: my.namespace.captstemplate.ui5
+  name: my.namespace.cap_ts_template.ui5
 type: application
 server:
   customMiddleware:
