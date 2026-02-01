@@ -1,5 +1,5 @@
 {
-    "_version": "1.81.0",
+    "_version": "2.0.0",
 
     "sap.app": {
         "id": "my.namespace.captstemplate.ui5",
@@ -84,8 +84,7 @@
                 "path": "my.namespace.captstemplate.ui5.view",
                 "controlAggregation": "pages",
                 "controlId": "app",
-                "transition": "slide",
-                "async": true
+                "transition": "slide"
             },
             "routes": [
                 {
@@ -104,8 +103,7 @@
         "rootView": {
             "viewName": "my.namespace.captstemplate.ui5.view.App",
             "type": "XML",
-            "id": "App",
-            "async": true
+            "id": "App"
         }
     }
 }
