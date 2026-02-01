@@ -7,7 +7,6 @@ import ODataContextBinding from "sap/ui/model/odata/v4/ODataContextBinding";
  */
 export default class Main extends Controller {
 
-    /*eslint-disable @typescript-eslint/no-empty-function*/
     public onInit(): void {
 
     }
@@ -17,10 +16,10 @@ export default class Main extends Controller {
 		ctx.setParameter('name', 'SAPUI5 TypeScript User');
 
 		ctx.invoke().then(() => {
-			const response = ctx.getBoundContext()!.getObject() as { value: string };
+			const response = ctx.getBoundContext().getObject() as { value: string };
 			MessageBox.show(response.value);
-		}).catch((error: any) => {
-			MessageBox.show("Error calling sayHello: " + error.message);
+		}).catch((error: unknown) => {
+			MessageBox.show("Error calling sayHello: " + (error as Error).message);
 		});
 	}
 

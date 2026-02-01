@@ -1,12 +1,12 @@
-import Controller from "sap/ui/core/mvc/Controller";
+import BaseController from "./BaseController";
 
 /**
  * @namespace my.namespace.captstemplate.ui5.controller
  */
-export default class App extends Controller {
+export default class App extends BaseController {
 
-    /*eslint-disable @typescript-eslint/no-empty-function*/
     public onInit(): void {
-
+		// apply content density mode to root view
+		this.getView().addStyleClass(this.getOwnerComponent().getContentDensityClass());
     }
 }

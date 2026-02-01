@@ -32,4 +32,8 @@ mta_archives/
 
 # @cap-js/cds-typer
 @cds-models
+
+# Testing reports
 app/ui5/report/
+coverage/
+.nyc_output/

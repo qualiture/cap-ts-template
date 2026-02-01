@@ -5,7 +5,7 @@ import Model from "sap/ui/model/Model";
 import ResourceModel from "sap/ui/model/resource/ResourceModel";
 import ResourceBundle from "sap/base/i18n/ResourceBundle";
 import Router from "sap/ui/core/routing/Router";
-import History from "sap/ui/core/routing/History";
+import UI5History from "sap/ui/core/routing/History";
 
 /**
  * @namespace my.namespace.captstemplate.ui5.controller
@@ -73,7 +73,7 @@ export default abstract class BaseController extends Controller {
 	 * If not, it will replace the current entry of the browser history with the main route.
 	 */
 	public onNavBack(): void {
-		const sPreviousHash = History.getInstance().getPreviousHash();
+		const sPreviousHash = UI5History.getInstance().getPreviousHash();
 		if (sPreviousHash !== undefined) {
 			window.history.go(-1);
 		} else {
