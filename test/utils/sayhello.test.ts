@@ -1,5 +1,5 @@
 import cds from '@sap/cds';
-import sayHello from '../srv/utils/sayhello';
+import sayHello from '../../srv/utils/sayhello';
 
 describe('Say Hello Tests', () => {
     describe('sayHello - Input Validation', () => {
