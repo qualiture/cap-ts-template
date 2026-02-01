@@ -8,6 +8,7 @@ const config: Config = {
     collectCoverageFrom: ['srv/**/*.ts'],
     moduleNameMapper: {
         '^(\\.{1,2}/.*)\\.js$': '$1',
+        '^#cds-models/(.*)$': '<rootDir>/@cds-models/$1',
     },
 };
 
