@@ -2,6 +2,10 @@
 
 This is a CAP / SAPUI5 project written in TypeScript, which can be used as a starting point for quick app development.
 
+## Why did I create this template?
+
+I wanted a **quick to setup**, **modern**, **easy to use** CAP template with a SAPUI5 frontend. Both should support **TypeScript**, and both should be **started with a single command**. In addition, it must contain **unit tests** for both CAP SAPUI5, **enforced coding styles and formatters** using **Git pre-commit hooks**, all in a template which is usable **within 1-2 minutes**.
+
 ## How to use
 
 1. Global-rename the namespace `my.namespace` to your own namespace, for instance `com.initech.reports`.
@@ -77,14 +81,15 @@ This project includes custom GitHub Copilot agents located in `.github/agents/` 
 ### How to Use
 
 1. Open GitHub Copilot Chat in VS Code
-2. Invoke an agent by typing `@` followed by the agent name (e.g., `@Product Owner`)
-3. Provide your request or context
+2. Click on the agent selector (dropdown) at the top of the Chat panel
+3. Select the desired agent (e.g., `Product Owner`)
+4. Provide your request or context
 
 **Recommended Workflow:**
 
-1. Start with `@Product Owner` to create a PRD for your feature idea
-2. Use the handoff to `@Architect` to generate technical specifications
-3. Use `@Developer` to implement the feature following TDD practices
+1. Start with `Product Owner` to create a PRD for your feature idea
+2. Use the handoff button to pass the PRD to `Architect` for technical specifications
+3. Use `Developer` to implement the feature following TDD practices
 
 The agents are designed to work together, with handoff capabilities to pass context between stages of development.
 
