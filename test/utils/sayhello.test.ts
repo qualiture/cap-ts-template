@@ -21,5 +21,4 @@ describe('Say Hello Tests', () => {
     describe('sayHello - Some more tests', () => {
         // Placeholder for future tests
     });
-
 });

@@ -75,6 +75,7 @@ export default abstract class BaseController extends Controller {
     public onNavBack(): void {
         const sPreviousHash = UI5History.getInstance().getPreviousHash();
         if (sPreviousHash !== undefined) {
+            // eslint-disable-next-line no-undef
             window.history.go(-1);
         } else {
             this.getRouter().navTo('main', {}, undefined, true);

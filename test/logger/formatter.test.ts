@@ -1,4 +1,3 @@
-import cds from '@sap/cds';
 import { simpleFormat } from '../../srv/logger/formatter';
 
 describe('CDS Logger Formatter Tests', () => {
@@ -23,7 +22,7 @@ describe('CDS Logger Formatter Tests', () => {
             { level: 2, label: '\x1b[33m[WARNING]\x1b[0m' },
             { level: 3, label: '\x1b[32m[INFO]\x1b[0m' },
             { level: 4, label: '\x1b[36m[DEBUG]\x1b[0m' },
-            { level: 5, label: '[5]' }, // Unknown level
+            { level: 5, label: '[5]' } // Unknown level
         ];
 
         levels.forEach(({ level, label }) => {

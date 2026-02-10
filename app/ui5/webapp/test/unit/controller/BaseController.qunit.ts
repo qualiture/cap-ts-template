@@ -2,13 +2,7 @@ import BaseController from 'my/namespace/cap_ts_template/ui5/controller/BaseCont
 
 QUnit.module('Sample BaseController controller test');
 
-QUnit.test(
-    'The BaseController controller class has a getOwnerComponent method',
-    function (assert) {
-        // as a very basic test example just check the presence of the "getOwnerComponent" method
-        assert.strictEqual(
-            typeof BaseController.prototype.getOwnerComponent,
-            'function'
-        );
-    }
-);
+QUnit.test('The BaseController controller class has a getOwnerComponent method', function (assert) {
+    // as a very basic test example just check the presence of the "getOwnerComponent" method
+    assert.strictEqual(typeof BaseController.prototype.getOwnerComponent, 'function');
+});
