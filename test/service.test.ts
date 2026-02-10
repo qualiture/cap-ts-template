@@ -17,7 +17,7 @@ describe('Service', () => {
             setFormat: jest.fn().mockReturnThis()
         };
         jest.spyOn(cds, 'log').mockReturnValue(mockLogger);
-        
+
         service = new Service('Service');
         service.on = jest.fn();
         jest.spyOn(cds.ApplicationService.prototype, 'init').mockResolvedValue();
@@ -37,8 +37,8 @@ describe('Service', () => {
     // test('should log service initialization', async () => {
     //     await service.init();
 
-    //     expect(mockLogger.info).toHaveBeenCalledWith('Service initialized', { 
-    //         service: service.name 
+    //     expect(mockLogger.info).toHaveBeenCalledWith('Service initialized', {
+    //         service: service.name
     //     });
     // });
 });

@@ -1,0 +1,5 @@
+{
+    "app/ui5/**/*.{ts,xml,json,yaml}": "npm run ui5lint -w app/ui5",
+    "*.{ts,mjs}": ["eslint --fix"],
+    "*.{ts,js,mjs,xml,json,css,md,yaml}": ["prettier --write"]
+}

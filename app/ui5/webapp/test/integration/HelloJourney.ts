@@ -9,8 +9,8 @@ opaTest('Should open the Hello dialog', function () {
     // Arrangements
     onTheMainPage.iStartMyUIComponent({
         componentConfig: {
-            name: 'my.namespace.cap_ts_template.ui5',
-        },
+            name: 'my.namespace.cap_ts_template.ui5'
+        }
     });
 
     // Actions
@@ -33,8 +33,8 @@ opaTest('Should close the Hello dialog', function () {
     // Arrangements
     onTheMainPage.iStartMyUIComponent({
         componentConfig: {
-            name: 'my.namespace.cap_ts_template.ui5',
-        },
+            name: 'my.namespace.cap_ts_template.ui5'
+        }
     });
 
     // Actions

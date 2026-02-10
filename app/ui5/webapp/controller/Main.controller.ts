@@ -6,7 +6,9 @@ import ODataContextBinding from 'sap/ui/model/odata/v4/ODataContextBinding';
  * @namespace my.namespace.cap_ts_template.ui5.controller
  */
 export default class Main extends Controller {
-    public onInit(): void {}
+    public onInit(): void {
+        console.info('Main controller initialized');
+    }
 
     public sayHello(): void {
         const ctx = this.getView().getModel().bindContext('/sayHello(...)') as ODataContextBinding;

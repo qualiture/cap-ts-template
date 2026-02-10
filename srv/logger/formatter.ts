@@ -13,7 +13,10 @@ const getLevelLabel = (level: number): string => {
     }
 };
 
+// eslint-disable-next-line @typescript-eslint/no-explicit-any, @typescript-eslint/no-unsafe-return
 export const simpleFormat = (id: string, level: number, ...args: any[]) => [
-    `\x1b[38;5;208m[${id}]\x1b[0m`, 
-    getLevelLabel(level), 
-    '-', ...args];
+    `\x1b[38;5;208m[${id}]\x1b[0m`,
+    getLevelLabel(level),
+    '-',
+    ...args // eslint-disable-line @typescript-eslint/no-unsafe-assignment
+];

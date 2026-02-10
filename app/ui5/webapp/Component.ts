@@ -8,7 +8,7 @@ import Device from 'sap/ui/Device';
 export default class Component extends BaseComponent {
     public static metadata = {
         manifest: 'json',
-        interfaces: ['sap.ui.core.IAsyncContentCreation'],
+        interfaces: ['sap.ui.core.IAsyncContentCreation']
     };
 
     private contentDensityClass: string;
@@ -33,7 +33,7 @@ export default class Component extends BaseComponent {
     public getContentDensityClass(): string {
         if (this.contentDensityClass === undefined) {
             // check whether FLP has already set the content density class; do nothing in this case
-            // eslint-disable-next-line @sap-ux/fiori-tools/sap-browser-api-warning, @sap-ux/fiori-tools/sap-no-proprietary-browser-api
+            // eslint-disable-next-line no-undef
             if (document.body.classList.contains('sapUiSizeCozy') || document.body.classList.contains('sapUiSizeCompact')) {
                 this.contentDensityClass = '';
             } else if (!Device.support.touch) {
